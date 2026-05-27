@@ -6,6 +6,10 @@
   --color-white: #ffffff;
   --color-black: #03050f;
   --color-border: #5e6488;
+  --color-progress: #4f4fff;
+  --color-progress-track: #d7dbf5;
+  --color-success: #389e0d;
+  --color-surface-plans: #fafbff;
   --gradient-badge: linear-gradient(90deg, #00f4e2 0%, #00ff7f 100%);
   --font-sans: "BR Sonoma", "Lato", "Aptos", system-ui, sans-serif;
 
@@ -39,6 +43,10 @@
   --color-primary-rimac: var(--color-primary);
   --color-primary-text: var(--color-primary-text);
   --color-border-rimac: var(--color-border);
+  --color-progress: var(--color-progress);
+  --color-progress-track: var(--color-progress-track);
+  --color-success: var(--color-success);
+  --color-surface-plans: var(--color-surface-plans);
   --color-black-rimac: var(--color-black);
   --color-white-rimac: var(--color-white);
   --color-card: var(--card);

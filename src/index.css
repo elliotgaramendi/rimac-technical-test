@@ -1,3 +1,13 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "./styles/theme.css";
+
+.plans-swiper .swiper-wrapper {
+  align-items: stretch;
+  padding-block: 0.5rem;
+}
+
+.plans-swiper .swiper-slide {
+  display: flex;
+  height: auto;
+}
