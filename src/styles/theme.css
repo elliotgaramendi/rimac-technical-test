@@ -1,0 +1,85 @@
+:root {
+  --color-background: #f8f9ff;
+  --color-logo: #f7052d;
+  --color-primary: #ff1c44;
+  --color-primary-text: #03050f;
+  --color-white: #ffffff;
+  --color-black: #03050f;
+  --color-border: #5e6488;
+  --gradient-badge: linear-gradient(90deg, #00f4e2 0%, #00ff7f 100%);
+  --font-sans: "BR Sonoma", "Lato", "Aptos", system-ui, sans-serif;
+
+  --radius: 0.625rem;
+  --background: var(--color-background);
+  --foreground: var(--color-primary-text);
+  --card: var(--color-white);
+  --card-foreground: var(--color-primary-text);
+  --popover: var(--color-white);
+  --popover-foreground: var(--color-primary-text);
+  --primary: var(--color-primary);
+  --primary-foreground: var(--color-white);
+  --secondary: #eef0ff;
+  --secondary-foreground: var(--color-primary-text);
+  --muted: #eef0ff;
+  --muted-foreground: #5e6488;
+  --accent: #eef0ff;
+  --accent-foreground: var(--color-primary-text);
+  --destructive: #d92d20;
+  --border: #d7dbf5;
+  --input: var(--color-border);
+  --ring: var(--color-primary);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-logo: var(--color-logo);
+  --color-primary-rimac: var(--color-primary);
+  --color-primary-text: var(--color-primary-text);
+  --color-border-rimac: var(--color-border);
+  --color-black-rimac: var(--color-black);
+  --color-white-rimac: var(--color-white);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-sans);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    @apply min-h-screen bg-background text-primary-text antialiased;
+    font-family: var(--font-sans);
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+}
