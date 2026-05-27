@@ -1,6 +1,11 @@
+import { AppProviders } from '@/app/providers/AppProviders'
+import { AppRouter } from '@/routes/AppRouter'
+
 function App() {
   return (
-    <h1>Seguro Salud Flexible | RIMAC</h1>
+    <AppProviders>
+      <AppRouter />
+    </AppProviders>
   )
 }
 
