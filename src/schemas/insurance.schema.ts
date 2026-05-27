@@ -22,10 +22,12 @@ export const insuranceFormSchema = z.object({
     .string()
     .trim()
     .regex(/^\d{9}$/, 'Ingresa un celular válido de 9 dígitos.'),
-  acceptsPrivacy: z.literal(true, {
-    error: 'Debes aceptar la política de privacidad.',
-  }),
-  acceptsCommunications: z.boolean(),
+  acceptsPrivacy: z
+    .boolean()
+    .refine(Boolean, 'Debes aceptar la política de privacidad.'),
+  acceptsCommunications: z
+    .boolean()
+    .refine(Boolean, 'Debes aceptar la política de comunicaciones comerciales.'),
 })
 
 export const userApiSchema = z
