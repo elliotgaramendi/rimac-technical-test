@@ -5,6 +5,7 @@ import { HomePage } from '@/pages/HomePage'
 import { PlansPage } from '@/pages/PlansPage'
 import { SummaryPage } from '@/pages/SummaryPage'
 import { ProtectedRoute } from '@/routes/ProtectedRoute'
+import { ScrollToTop } from '@/routes/ScrollToTop'
 import {
   hasApplicantData,
   hasSelectedPlan,
@@ -16,15 +17,18 @@ export function AppRouter() {
   const canViewSummary = useInsuranceStore(hasSelectedPlan)
 
   return (
-    <Routes>
-      <Route path={ROUTES.home} element={<HomePage />} />
-      <Route element={<ProtectedRoute isAllowed={canViewPlans} />}>
-        <Route path={ROUTES.plans} element={<PlansPage />} />
-      </Route>
-      <Route element={<ProtectedRoute isAllowed={canViewSummary} />}>
-        <Route path={ROUTES.summary} element={<SummaryPage />} />
-      </Route>
-      <Route path="*" element={<Navigate to={ROUTES.home} replace />} />
-    </Routes>
+    <>
+      <ScrollToTop />
+      <Routes>
+        <Route path={ROUTES.home} element={<HomePage />} />
+        <Route element={<ProtectedRoute isAllowed={canViewPlans} />}>
+          <Route path={ROUTES.plans} element={<PlansPage />} />
+        </Route>
+        <Route element={<ProtectedRoute isAllowed={canViewSummary} />}>
+          <Route path={ROUTES.summary} element={<SummaryPage />} />
+        </Route>
+        <Route path="*" element={<Navigate to={ROUTES.home} replace />} />
+      </Routes>
+    </>
   )
 }
