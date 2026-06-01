@@ -38,8 +38,8 @@ export function HomePage() {
         <meta name="description" content="Ahorra en tu Seguro de Salud y aprovecha los beneficios de atención médica en clínicas y muchos otros más. Conoce más aquí." />
       </Helmet>
 
-      <article className="py-6 md:py-8">
-        <div className="container px-6 mx-auto grid gap-8 md:grid-cols-2 md:items-center md:gap-24">
+      <article className="min-h-dvh flex py-6 md:py-8">
+        <div className="container px-6 mx-auto grid items-center gap-8 md:grid-cols-2 md:gap-24">
           <figure className="hidden md:block md:justify-self-end">
             <img
               src="/assets/home-hero-family.jpg"
@@ -47,6 +47,7 @@ export function HomePage() {
               width={480}
               height={560}
               className="rounded-3xl object-cover"
+              loading="lazy"
             />
           </figure>
 
@@ -73,6 +74,7 @@ export function HomePage() {
                 width={136}
                 height={160}
                 className="rounded-3xl object-cover md:hidden"
+                loading="lazy"
               />
             </div>
 

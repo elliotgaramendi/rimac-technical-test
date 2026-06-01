@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 
 export function AppHeader() {
   return (
-    <header>
+    <header className="fixed top-0 z-10 w-full bg-background">
       <nav className="py-3">
         <div className="container flex items-center justify-between px-6 mx-auto">
           <Link aria-label="RIMAC - Ir al inicio" to="/">

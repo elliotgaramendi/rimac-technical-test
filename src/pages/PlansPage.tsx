@@ -58,7 +58,7 @@ export function PlansPage() {
   }
 
   return (
-    <AppLayout className="bg-surface-plans">
+    <AppLayout className="bg-surface-plans pt-14 md:pt-15">
       <Helmet>
         <title>Compra tu seguro de salud y empieza a ahorrar | RIMAC Seguros</title>
         <meta

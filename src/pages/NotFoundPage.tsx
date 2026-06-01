@@ -16,7 +16,7 @@ export function NotFoundPage() {
         />
       </Helmet>
 
-      <article className="py-16 md:py-24">
+      <article className="min-h-dvh flex items-center py-16 md:py-24">
         <div className="container px-6 mx-auto">
           <section
             aria-labelledby="not-found-title"

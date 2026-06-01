@@ -27,7 +27,7 @@ export function SummaryPage() {
   }
 
   return (
-    <AppLayout className="bg-surface-plans">
+    <AppLayout className="bg-surface-plans pt-14 md:pt-15">
       <Helmet>
         <title>Resumen del seguro | RIMAC Seguros</title>
         <meta
